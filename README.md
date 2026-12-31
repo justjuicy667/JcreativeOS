@@ -1,2 +1,0 @@
-# JcreativeOS
-A personal OS
